@@ -37,8 +37,6 @@ Unlike standard models trained purely on human preference, `onYma 001` evaluates
 
 ### Installation
 Clone this repository and build the local model in three commands:
-
-```bash
 git clone https://github.com
 cd onyma-001
 ollama create onyma001 -f Modelfile
