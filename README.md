@@ -34,19 +34,22 @@ Unlike standard models trained purely on human preference, `onYma 001` evaluates
 ### Prerequisites
 * [Ollama](https://ollama.com) installed on your system (Linux, macOS, Windows, or Raspberry Pi OS).
 * Minimum 4 GB RAM recommended (model footprint: ~2.0 GB).
-
+* 
 ### Installation
+
 Clone this repository and build the local model in three commands:
+
+```bash
 git clone https://github.com
 cd onyma-001
 ollama create onyma001 -f Modelfile
 ```
 
 ### Run the Model
+
 ```bash
 ollama run onyma001
 ```
-
 ---
 
 ## Hardware & Edge Deployment
