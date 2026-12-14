@@ -40,7 +40,7 @@ Unlike standard models trained purely on human preference, `onYma 001` evaluates
 Clone this repository and build the local model in three commands:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/onyma9-boop/onyma-001.git
 cd onyma-001
 ollama create onyma001 -f Modelfile
 ```
